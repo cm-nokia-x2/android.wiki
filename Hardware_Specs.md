@@ -1,6 +1,7 @@
 # Nokia X2DS Hardware specs
 
 ## Soc
+**Qualcomm MSM8610**   
 
 ## Sensors
 **Lite-On LTR-554ALS** digital light and proximity sensor   
