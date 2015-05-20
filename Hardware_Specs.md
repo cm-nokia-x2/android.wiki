@@ -17,7 +17,7 @@
 **Bosch Sensortec BMA250** acceleration sensor   
 
 ## Camera   
-**OmniVision OV7695** MIPI:YUV422,RAW8;SPI:YUV422,RAW8/10,0.3MP VGA:640x480   
+**OmniVision OV7695** MIPI:YUV422,RAW8;SPI:YUV422,RAW8/10,0.3MP VGA:640x480       
 **Smia** Sensor   
 **AS3644** led flash   
 
