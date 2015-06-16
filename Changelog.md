@@ -1,4 +1,7 @@
 # CM-11.0
+## 20150616
+Sound works during calls   
+OTA updates   
 
 ## 20150527
 Camera will work now   
