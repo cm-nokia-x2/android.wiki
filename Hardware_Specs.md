@@ -19,5 +19,5 @@
 ## Camera   
 **OmniVision OV7695** MIPI:YUV422,RAW8;SPI:YUV422,RAW8/10,0.3MP VGA:640x480       
 **Smia++ Toshiba RAISU 5MP**   
-**AS3644** led flash   
+**AMS AS3644** led-flash driver [Link to homepage](http://ams.com/eng/Products/Lighting-Management/Camera-Flash-LED-Drivers/AS3644)   
 
