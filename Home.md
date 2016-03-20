@@ -10,3 +10,7 @@
 
 ## Support
 [4PDA forum thread](http://4pda.ru/forum/index.php?showtopic=651024) (Russian language) 
+
+## Thanks  
+Most part of device and kernel sources reuse works of [KonstaT](https://github.com/KonstaT/) for ZTE Kis3. 
+Big thanks to him, for his great work, and all other [CyanogenMod](https://github.com/cyanogenmod) developers!
