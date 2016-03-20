@@ -1,6 +1,7 @@
 # Unofficial CyanogenMod Android port to Nokia Ara phone (X2/RM-1013)
 
 ## Current state
+**CM-13.0**: Not working yet  
 **CM-12.1**: Not working yet   
 **CM-11.0**: Most features working, but some bugs possibly left    
 
