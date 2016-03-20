@@ -3,7 +3,7 @@
 ## Current state
 **CM-13.0**: Not working yet  
 **CM-12.1**: Not working yet   
-**CM-11.0**: Most features working, but some bugs possibly left    
+**CM-11.0**: Everything working, report if you found any issue   
 
 ## Download location
 [Main download server](http://vasy.ru/CyanogenModOTA/builds/full/)   
